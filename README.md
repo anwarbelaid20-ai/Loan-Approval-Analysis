@@ -208,6 +208,7 @@ The project answers the following business questions:
 # 📁 Repository Structure
 
 ```
+text
 Loan-Approval-Analysis
 │
 ├── loan_analysis.ipynb
@@ -216,7 +217,17 @@ Loan-Approval-Analysis
 ├── dashboard_page1.png
 ├── dashboard_page2.png
 ├── python_analysis.png
-└── README.md
+└── README.md   QUELLE est la différence 
+
+
+```
+# 📌 Repository Content
+
+- 📓 Python notebook (`loan_analysis.ipynb`)
+- 📊 Power BI dashboard (`Loan_Approval_Dashboard.pbix`)
+- 📄 Dataset (`loan_data.csv`)
+- 📸 Dashboard screenshots
+- 📖 Project documentation (README)
 ```
 
 ---
